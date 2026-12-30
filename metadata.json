@@ -1,0 +1,6 @@
+{
+  "name": "JESS FAMILY RESTAURANT",
+  "description": "Family-friendly Goan, Indian, Tandoor, Seafood & Chinese dining in Verna, Cortalim, Goa. Rated 4.3/5 from 1.3K Google reviews. Open Tue–Sun (Closed Mondays).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
